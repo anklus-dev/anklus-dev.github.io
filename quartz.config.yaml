@@ -31,15 +31,15 @@ configuration:
         highlight: "rgba(172, 176, 190, 0.15)"  # Latte Overlay0 tinted
         textHighlight: "#df8e1d88"              # Latte Yellow
       darkMode:
-        light: "#cdd6f4"        # Mocha Text
-        lightgray: "#a6adc8"    # Mocha Subtext0
-        gray: "#7f849c"         # Mocha Overlay1
-        darkgray: "#45475a"     # Mocha Surface1
-        dark: "#1e1e2e"         # Mocha Base
-        secondary: "#b4befe"    # Mocha Lavender
-        tertiary: "#7b97aa"     # Hover Blue
-        highlight: "rgba(143, 159, 169, 0.15)"
-        textHighlight: "#b3aa0288"
+        light: "#1e1e2e"        # Mocha Base (background)
+        lightgray: "#45475a"    # Mocha Surface1 (borders)
+        gray: "#7f849c"         # Mocha Overlay1 (graph links, muted)
+        darkgray: "#bac2de"     # Mocha Subtext1 (body text)
+        dark: "#cdd6f4"         # Mocha Text (headings)
+        secondary: "#cba6f7"    # Mocha Mauve (links)
+        tertiary: "#89b4fa"     # Mocha Blue (hover)
+        highlight: "rgba(88, 91, 112, 0.15)"   # Surface2 tinted
+        textHighlight: "#f9e2af88"             # Mocha Yellow
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
