@@ -27,7 +27,7 @@ configuration:
         darkgray: "#4c4f69"     # Latte Text
         dark: "#1e1e2e"         # keeping dark text readable
         secondary: "#8839ef"    # Latte Mauve
-        tertiary: "#284b63"     # Latte Green
+        tertiary: "#284b63"     # Hover Blue
         highlight: "rgba(172, 176, 190, 0.15)"  # Latte Overlay0 tinted
         textHighlight: "#df8e1d88"              # Latte Yellow
       darkMode:
@@ -37,7 +37,7 @@ configuration:
         darkgray: "#45475a"     # Mocha Surface1
         dark: "#1e1e2e"         # Mocha Base
         secondary: "#b4befe"    # Mocha Lavender
-        tertiary: "#7b97aa"     # Mocha Green
+        tertiary: "#7b97aa"     # Hover Blue
         highlight: "rgba(143, 159, 169, 0.15)"
         textHighlight: "#b3aa0288"
 plugins:
